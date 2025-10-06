@@ -1,20 +1,28 @@
----
-name: Feature request
-about: Suggest an idea for this project
-title: ''
-labels: ''
-assignees: ''
+# 🛍️ D&B Online Pasal
 
----
+A cross-platform React Native (Expo) e-commerce app for showcasing products, managing orders, and tracking deliveries.
 
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+## 🚀 Features
+- 🏠 Product showcase and categories
+- 🛒 Add to cart and checkout
+- 💳 Payment integration (wamd / cashondelivery)
+- 🚚 Order tracking
+- 👤 User login and profile
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+## 🧩 Tech Stack
+- **React Native (Expo)**
+- **React Navigation**
+- **Async Storage** for cart persistence
+- **Firebase** (planned for backend)
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
+## 🛠️ Setup
+```bash
+# 1. Clone the repo
+git clone https://github.com/< dnbonlinepasal >/dnb-online-pasal.git
+cd dnb-online-pasal
 
-**Additional context**
-Add any other context or screenshots about the feature request here.
+# 2. Install dependencies
+npm install
+
+# 3. Start development
+npx expo start
